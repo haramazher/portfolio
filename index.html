@@ -1514,6 +1514,13 @@
   .hero-visual{min-height:0}
   .device-composition{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
 }
+
+/* === Round 3: showcase tablet frame exact width (2026-12-06) === */
+@media (max-width:720px){
+  .device-composition{grid-template-columns:minmax(0,192px) minmax(0,1fr);gap:20px 12px}
+  .portfolio-frame-tablet{justify-self:center;width:100%;rotate:0deg}
+  .portfolio-frame-phone{justify-self:center;width:min(100%,128px);rotate:0deg}
+}
 </style>
 </head>
 <body>
