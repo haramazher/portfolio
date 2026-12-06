@@ -1464,6 +1464,47 @@
     .projects-view .archive-moviebox:hover .archive-site-shot{transform:none}
     .archive-site-visual:has(.card-site-preview):after{background:linear-gradient(180deg,transparent 56%,rgba(0,0,0,.18))}.archive-card:hover .card-site-preview .site-shot-shell,.featured-project-card:hover .card-site-preview .site-shot-shell{transform:translateY(-2px) scale(1.012)}.card-site-preview .site-shot-shell{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
     @media(max-width:720px){.card-site-preview{padding:8px}.site-shot-page{padding:7px 8px}.site-shot-hero{height:90px}.site-shot-copy b{font-size:12px}.site-shot-cards span{height:27px}.preview-apk .site-shot-art{height:78px}.work .featured-project-card .card-site-preview{padding:10px}.work .featured-project-card .site-shot-hero{height:94px}}
+
+/* === Tablet & mobile optimization overrides (2026-12-06) === */
+@media (max-width:980px){
+  .nav-inner{height:64px;gap:8px}
+  .menu-btn{display:block;margin-left:auto}
+  .nav-links{display:none;position:absolute;left:14px;right:14px;top:64px;padding:9px;background:#120e19;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:16px;flex-direction:column;align-items:stretch;gap:0}
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:12px 10px;border-radius:10px}
+  .nav-cta{display:none}
+  .nav-cta.whatsapp-cta{display:inline-flex;width:42px;height:42px;padding:0;justify-content:center;flex:0 0 42px}
+  .nav-cta.whatsapp-cta span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  .nav-logo{width:39px;height:39px;border-radius:11px}
+  .nav-mark{font-size:.58rem;letter-spacing:.05em}
+  html[data-theme="light"] .nav-links{background:#ffffff}
+  .hero{min-height:0;padding:60px 0 44px}
+  .expertise-skills,.responsive-showcase,.more-about,.services,.work,.testimonials{padding-block:84px}
+  .trust-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-main{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  .nav-links{background:#120e19}
+  html[data-theme="light"] .nav-links{background:#ffffff}
+  .hero{min-height:0;padding:44px 0 32px}
+  .expertise-skills,.responsive-showcase,.more-about,.services,.work{padding-block:60px}
+  .testimonials,.skills,.contact{padding:60px 0}
+  .expertise-card{min-height:0;padding:20px}
+  .testimonial-carousel .testimonial-card{flex:0 0 min(76vw,280px);width:min(76vw,280px);min-height:0;padding:20px}
+  .testimonial-carousel{animation-duration:55s}
+  .trust-card-grid{grid-template-columns:1fr}
+  .footer-main{grid-template-columns:1fr}
+}
+
+@media (max-width:720px){
+  .all-device-gallery{padding:24px 10px 30px}
+  .device-composition{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 14px}
+  .portfolio-frame-desktop .portfolio-screen{--screen-h:232px}
+  .portfolio-frame-tablet{justify-self:center;width:min(100%,196px);height:302px}
+  .portfolio-frame-tablet .portfolio-screen{--screen-h:256px}
+  .portfolio-frame-phone{justify-self:center;width:min(100%,128px);height:268px}
+  .portfolio-frame-phone .portfolio-screen{--screen-h:222px}
+}
 </style>
 </head>
 <body>
