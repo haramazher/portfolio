@@ -1505,6 +1505,15 @@
   .portfolio-frame-phone{justify-self:center;width:min(100%,128px);height:268px}
   .portfolio-frame-phone .portfolio-screen{--screen-h:222px}
 }
+
+/* === Round 2: hero portrait space + showcase tablet frame (2026-12-06) === */
+@media (max-width:980px){
+  .hero-visual{min-height:470px}
+}
+@media (max-width:720px){
+  .hero-visual{min-height:0}
+  .device-composition{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+}
 </style>
 </head>
 <body>
