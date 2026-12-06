@@ -1464,6 +1464,9 @@
     .projects-view .archive-moviebox:hover .archive-site-shot{transform:none}
     .archive-site-visual:has(.card-site-preview):after{background:linear-gradient(180deg,transparent 56%,rgba(0,0,0,.18))}.archive-card:hover .card-site-preview .site-shot-shell,.featured-project-card:hover .card-site-preview .site-shot-shell{transform:translateY(-2px) scale(1.012)}.card-site-preview .site-shot-shell{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
     @media(max-width:720px){.card-site-preview{padding:8px}.site-shot-page{padding:7px 8px}.site-shot-hero{height:90px}.site-shot-copy b{font-size:12px}.site-shot-cards span{height:27px}.preview-apk .site-shot-art{height:78px}.work .featured-project-card .card-site-preview{padding:10px}.work .featured-project-card .site-shot-hero{height:94px}}
+
+/* === Sideways scroll guard: stop the page scrolling right into empty space on tablet and mobile (2026-12-06) === */
+html,body{overflow-x:hidden;overflow-x:clip}
 </style>
 </head>
 <body>
